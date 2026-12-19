@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn { @apply inline-block rounded-full bg-coral px-6 py-3 font-semibold text-white transition hover:bg-coral-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2; }
+  .btn-alt { @apply inline-block rounded-full border-2 border-pine px-6 py-3 font-semibold text-pine transition hover:bg-pine hover:text-white; }
+  .field { @apply mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 focus:border-pine focus:outline-none focus:ring-1 focus:ring-pine; }
+  .label { @apply block text-sm font-medium; }
+  .prose-ms { @apply space-y-4 leading-relaxed; }
+  .prose-ms h2 { @apply mt-8 font-display text-2xl font-bold text-pine; }
+  .prose-ms h3 { @apply mt-6 text-lg font-semibold; }
+  .prose-ms ul { @apply list-disc space-y-1 pl-6; }
+  .prose-ms ol { @apply list-decimal space-y-1 pl-6; }
+  .prose-ms a { @apply text-coral-dark underline; }
+  .todo { @apply rounded-lg border-2 border-dashed border-coral bg-white p-4 text-sm text-stone-600; }
+}

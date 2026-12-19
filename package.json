@@ -1,0 +1,19 @@
+{
+  "name": "mam-se",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node src/build.mjs && tailwindcss -i src/assets/input.css -o docs/assets/style.css --minify",
+    "serve": "npx --yes http-server docs -p 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}

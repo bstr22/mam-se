@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merch | Mám se.</title>
+<meta name="description" content="Merch Mám se. – objednávka s platbou přes QR Platbu.">
+<link rel="canonical" href="https://mam-se.cz/merch/">
+<meta property="og:title" content="Merch | Mám se.">
+<meta property="og:description" content="Merch Mám se. – objednávka s platbou přes QR Platbu.">
+<meta property="og:locale" content="cs_CZ">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="bg-cream font-sans text-ink antialiased">
+<a href="#obsah" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-white focus:p-2">Přeskočit na obsah</a>
+<header class="sticky top-0 z-40 border-b border-stone-200 bg-cream/95 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+    <a href="/" class="font-display text-2xl font-bold text-pine">Mám se<span class="text-coral">.</span></a>
+    <div class="flex items-center gap-2">
+      <a href="/merch/" class="relative rounded-full px-3 py-2 hover:bg-pine-light" aria-label="Košík">🛒<span data-cart-count hidden class="absolute -right-1 -top-1 min-w-[1.25rem] rounded-full bg-coral px-1 text-center text-xs font-bold text-white"></span></a>
+      <button id="menu-toggle" class="rounded border border-stone-300 px-3 py-2 lg:hidden" aria-controls="menu" aria-expanded="false">Menu</button>
+    </div>
+  </div>
+  <nav id="menu" class="hidden border-t border-stone-200 px-4 pb-3 text-sm lg:block lg:border-0 lg:pb-2" aria-label="Hlavní menu">
+    <div class="mx-auto max-w-6xl lg:flex lg:flex-wrap lg:gap-x-1">
+<a href="/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Úvod</a>
+<a href="/o-mam-se/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">O Mám se.</a>
+<a href="/koucink-mentoring-a-pruvodcovstvi/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Koučink, mentoring a průvodcovství</a>
+<a href="/cenik/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Ceník</a>
+<a href="/workshopy-akce-a-kurzy/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Workshopy, akce a kurzy</a>
+<a href="/no-dovol-si/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">No, dovol si!</a>
+<a href="/smysluplne-spoluprace/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Smysluplné spolupráce</a>
+<a href="/portfolio/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Portfolio</a>
+<a href="/kdo-jsem/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Kdo jsem</a>
+<a href="/reference/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Reference</a>
+<a href="/kontakt/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block">Kontakt</a>
+<a href="/merch/" class="block rounded px-3 py-2 hover:bg-pine-light lg:inline-block font-bold text-pine" aria-current="page">Merch</a>
+    </div>
+  </nav>
+</header>
+<main id="obsah">
+<div class="mx-auto max-w-6xl px-4 py-12" id="shop">
+  <h1 class="font-display text-4xl font-bold text-pine">Merch</h1>
+  <p class="mt-2 text-stone-700">Ceny jsou konečné, nejsem plátce DPH. Platba převodem přes QR Platbu.</p>
+  <div id="catalog" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+
+  <section class="mt-14" aria-labelledby="kosik-h">
+    <h2 id="kosik-h" class="font-display text-3xl font-bold text-pine">Košík</h2>
+    <div id="cart-items" class="mt-4"></div>
+    <div id="checkout" hidden class="mt-8 grid gap-8 lg:grid-cols-2">
+      <form id="order-form" class="space-y-4 rounded-2xl bg-white p-6 ring-1 ring-stone-200">
+        <fieldset><legend class="label mb-2">Doprava</legend><div id="ship-options" class="space-y-2"></div></fieldset>
+        <div><label class="label" for="jmeno">Jméno a příjmení *</label><input class="field" id="jmeno" name="jmeno" required autocomplete="name"></div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div><label class="label" for="email">E-mail *</label><input class="field" id="email" name="email" type="email" required autocomplete="email"></div>
+          <div><label class="label" for="telefon">Telefon *</label><input class="field" id="telefon" name="telefon" type="tel" required autocomplete="tel"></div>
+        </div>
+        <div id="addr-wrap"><label class="label" for="adresa" id="addr-label">Adresa</label><input class="field" id="adresa" name="adresa"></div>
+        <div><label class="label" for="poznamka">Poznámka <span class="font-normal text-stone-500">(nepovinné)</span></label><textarea class="field" id="poznamka" name="poznamka" rows="2" maxlength="500"></textarea></div>
+        <div class="hidden" aria-hidden="true"><label>Web <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="flex items-start gap-2 text-sm"><input type="checkbox" name="souhlas" required class="mt-1 accent-[#2f5d50]"><span>Souhlasím s <a class="underline" href="/obchodni-podminky/" target="_blank" rel="noopener">obchodními podmínkami</a> a se zpracováním osobních údajů (<a class="underline" href="/ochrana-osobnich-udaju/" target="_blank" rel="noopener">GDPR</a>). *</span></label>
+        <p id="order-err" role="alert" class="text-sm font-semibold text-red-700"></p>
+        <button id="order-btn" class="btn w-full" type="submit">Odeslat objednávku</button>
+      </form>
+      <aside class="h-fit rounded-2xl bg-white p-6 ring-1 ring-stone-200">
+        <h3 class="font-display text-xl font-bold">Shrnutí</h3>
+        <dl class="mt-4 space-y-2">
+          <div class="flex justify-between"><dt>Zboží</dt><dd id="t-sub"></dd></div>
+          <div class="flex justify-between"><dt>Doprava</dt><dd id="t-ship"></dd></div>
+          <div class="flex justify-between border-t border-stone-200 pt-2 text-xl font-bold"><dt>Celkem</dt><dd id="t-total"></dd></div>
+        </dl>
+        <p class="mt-4 text-sm text-stone-600">Po odeslání se zobrazí QR kód k platbě a pošleme ho i e-mailem. Odstoupení od smlouvy: <a class="underline" href="/odstoupit-od-smlouvy/">14 dnů</a>.</p>
+      </aside>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="mt-16 bg-pine text-sm text-white">
+  <div class="mx-auto max-w-6xl space-y-3 px-4 py-8">
+    <p>Veronika Stránská / Mám se. | IČO: 30004926 | Nejsem plátce DPH | Sídlo: Jihlavská 761/52, 664 41, Troubsko | E-mail: <a class="underline" href="mailto:mam.se.tecka@gmail.com">mam.se.tecka@gmail.com</a></p>
+    <p class="space-x-4"><a class="underline" href="/obchodni-podminky/">Obchodní podmínky</a><a class="underline" href="/ochrana-osobnich-udaju/">Ochrana osobních údajů</a><a class="underline" href="/odstoupit-od-smlouvy/">Odstoupit od smlouvy</a></p>
+  </div>
+</footer>
+<script src="/assets/config.js"></script>
+<script src="/assets/qrcode.js"></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

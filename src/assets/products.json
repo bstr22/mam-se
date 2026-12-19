@@ -1,0 +1,18 @@
+[
+  {
+    "id": "mikina",
+    "nazev": "Mikina Mám se.",
+    "popis": "Pohodlná mikina s tečkou. (Ukázkový produkt – upravte v tomto souboru i v listu Produkty.)",
+    "cena": 1290,
+    "varianty": ["S/M", "L/XL"],
+    "obrazek": "/assets/img/mikina.svg"
+  },
+  {
+    "id": "tricko",
+    "nazev": "Tričko Mám se.",
+    "popis": "Bavlněné tričko. (Ukázkový produkt.)",
+    "cena": 590,
+    "varianty": ["S/M", "L/XL"],
+    "obrazek": "/assets/img/tricko.svg"
+  }
+]
